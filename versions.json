@@ -58,5 +58,9 @@
   {
     "version": "pr-64",
     "url": "https://eclipse-score.github.io/inc_daal/pr-64/"
+  },
+  {
+    "version": "pr-65",
+    "url": "https://eclipse-score.github.io/inc_daal/pr-65/"
   }
 ]
